@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SCANDAL - Japanese Rock Band</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+body {
+  font-family: "Lato", sans-serif;
+  background-color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.mySlides {
+  display: none;
+}
+
+.w3-bar {
+  letter-spacing: 2px;
+}
+
+.pink {
+  background-color: #e91e63;
+  color: white;
+}
+
+.section-title {
+  letter-spacing: 5px;
+}
+
+.member-img {
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.member-img:hover {
+  opacity: 0.8;
+  transform: scale(1.03);
+}
+
+.album-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.social-icons a {
+  color: #222;
+  padding: 10px;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #e91e63;
+}
+
+#tour {
+  background-color: #171717;
+}
+
+footer {
+  background-color: #f5f5f5;
+}
+
+.hero-img {
+  width: 100%;
+  max-height: 750px;
+  object-fit: cover;
+}
+
+@media (max-width:600px) {
+  .hero-img {
+    height: 400px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<div class="w3-top">
+  <div class="w3-bar w3-black w3-card">
+
+    <a href="#home" class="w3-bar-item w3-button w3-padding-large">
+      SCANDAL
+    </a>
+
+    <a href="javascript:void(0)"
+       class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+       onclick="myFunction()">
+       <i class="fa fa-bars"></i>
+    </a>
+
+    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">HOME</a>
+    <a href="#band" class="w3-bar-item w3-button w3-padding-large w3-hide-small">BAND</a>
+    <a href="#members" class="w3-bar-item w3-button w3-padding-large w3-hide-small">MEMBERS</a>
+    <a href="#music" class="w3-bar-item w3-button w3-padding-large w3-hide-small">MUSIC</a>
+    <a href="#tour" class="w3-bar-item w3-button w3-padding-large w3-hide-small">TOUR</a>
+    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">CONTACT</a>
+
+    <a href="https://www.youtube.com/@SCANDAL"
+       target="_blank"
+       class="w3-bar-item w3-button w3-padding-large w3-right w3-hide-small">
+       <i class="fa fa-youtube-play"></i>
+    </a>
+
+  </div>
+</div>
+
+<!-- MOBILE NAVIGATION -->
+
+<div id="navDemo"
+     class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top"
+     style="margin-top:46px">
+
+  <a href="#home" class="w3-bar-item w3-button" onclick="myFunction()">HOME</a>
+  <a href="#band" class="w3-bar-item w3-button" onclick="myFunction()">BAND</a>
+  <a href="#members" class="w3-bar-item w3-button" onclick="myFunction()">MEMBERS</a>
+  <a href="#music" class="w3-bar-item w3-button" onclick="myFunction()">MUSIC</a>
+  <a href="#tour" class="w3-bar-item w3-button" onclick="myFunction()">TOUR</a>
+  <a href="#contact" class="w3-bar-item w3-button" onclick="myFunction()">CONTACT</a>
+
+</div>
+
+<!-- PAGE CONTENT -->
+
+<div class="w3-content" style="max-width:2000px;margin-top:46px">
+
+<!-- HOME / AUTOMATIC SLIDESHOW -->
+
+<div id="home">
+
+  <div class="mySlides w3-display-container w3-center">
+    <img class="hero-img"
+    src="https://www.sonymusic.co.jp/adm_image/common/artist_image/70005000/70005130/artist_photo/49941.jpg"
+    alt="SCANDAL Japanese rock band">
+
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32">
+      <h2><b>SCANDAL</b></h2>
+      <p><b>Japanese Girls' Rock Band</b></p>
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center">
+    <img class="hero-img"
+    src="https://ogre.natalie.mu/media/pp/scandal16/scandal16_thumb.jpg?imdensity=1&imwidth=1280"
+    alt="SCANDAL band promotional photo">
+
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32">
+      <h2><b>FOUR MEMBERS. ONE BAND.</b></h2>
+      <p><b>Music, friendship, and passion.</b></p>
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center">
+    <img class="hero-img"
+    src="https://www.billboard-japan.com/common/special/interview/220124_scandal/image/211226%20o1878.jpg"
+    alt="SCANDAL band portrait">
+
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32">
+      <h2><b>ROCK YOUR WORLD</b></h2>
+      <p><b>Discover the music of SCANDAL!</b></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- BAND INTRODUCTION -->
+
+<div class="w3-container w3-content w3-center w3-padding-64"
+     style="max-width:850px" id="band">
+
+  <h2 class="section-title">ABOUT SCANDAL</h2>
+
+  <p class="w3-opacity"><i>Four girls. One dream. Endless music.</i></p>
+
+  <p class="w3-justify">
+    SCANDAL is a Japanese all-female rock band formed in Osaka, Japan,
+    in August 2006. The group consists of four talented members:
+    HARUNA, MAMI, TOMOMI, and RINA.
+
+    They originally met at a vocal and dance school and began
+    performing together before making their major debut with
+    the single "DOLL" in 2008.
+
+    Known for their energetic performances, catchy songs,
+    powerful vocals, and amazing instrument skills, SCANDAL
+    has gained fans from different parts of the world.
+
+    Their music combines rock, pop, and punk influences,
+    creating a unique sound that makes them one of Japan's
+    most recognizable all-female rock bands.
+  </p>
+
+  <img
+  src="https://www.sonymusic.co.jp/adm_image/common/artist_image/70005000/70005130/artist_photo/49941.jpg"
+  alt="SCANDAL members"
+  style="width:85%;max-width:650px;border-radius:8px">
+
+</div>
+
+<!-- MEMBERS SECTION -->
+
+<div class="w3-light-grey" id="members">
+
+  <div class="w3-container w3-content w3-center w3-padding-64"
+       style="max-width:1000px">
+
+    <h2 class="section-title">MEET THE MEMBERS</h2>
+
+    <p class="w3-opacity">
+      <i>Get to know the four amazing members of SCANDAL.</i>
+    </p>
+
+    <div class="w3-row-padding w3-padding-32">
+
+      <!-- HARUNA -->
+
+      <div class="w3-quarter w3-margin-bottom">
+        <img class="member-img"
+        src="https://www.sonymusic.co.jp/adm_image/common/artist_image/70005000/70005130/artist_photo/49941.jpg"
+        alt="HARUNA - SCANDAL">
+
+        <h3>HARUNA</h3>
+        <p class="w3-opacity">Vocal & Guitar</p>
+        <p>
+          The lead vocalist and guitarist of SCANDAL.
+          Known for her powerful voice and stage presence.
+        </p>
+      </div>
+
+      <!-- MAMI -->
+
+      <div class="w3-quarter w3-margin-bottom">
+        <img class="member-img"
+        src="https://ogre.natalie.mu/media/pp/scandal16/scandal16_thumb.jpg?imdensity=1&imwidth=1280"
+        alt="MAMI - SCANDAL">
+
+        <h3>MAMI</h3>
+        <p class="w3-opacity">Guitar & Vocal</p>
+        <p>
+          The lead guitarist of the group.
+          She contributes amazing guitar skills and vocals.
+        </p>
+      </div>
+
+      <!-- TOMOMI -->
+
+      <div class="w3-quarter w3-margin-bottom">
+        <img class="member-img"
+        src="https://www.billboard-japan.com/common/special/interview/220124_scandal/image/211226%20o1878.jpg"
+        alt="TOMOMI - SCANDAL">
+
+        <h3>TOMOMI</h3>
+        <p class="w3-opacity">Bass & Vocal</p>
+        <p>
+          The bassist of SCANDAL, bringing rhythm,
+          energy, and personality to their music.
+        </p>
+      </div>
+
+      <!-- RINA -->
+
+      <div class="w3-quarter w3-margin-bottom">
+        <img class="member-img"
+        src="https://blog.sweelee.com/uploads/2020/08/SCANDAL_spice_main-scaled.jpg"
+        alt="RINA - SCANDAL">
+
+        <h3>RINA</h3>
+        <p class="w3-opacity">Drums & Vocal</p>
+        <p>
+          The drummer of the band, known for her
+          creative style and powerful beats.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MUSIC SECTION -->
+
+<div class="w3-container w3-content w3-padding-64"
+     style="max-width:1100px" id="music">
+
+  <h2 class="section-title w3-center">SCANDAL MUSIC</h2>
+
+  <p class="w3-opacity w3-center">
+    <i>Listen to some of their music!</i>
+  </p>
+
+  <div class="w3-row-padding w3-padding-32">
+
+    <div class="w3-third w3-margin-bottom">
+      <img class="album-img"
+      src="https://i.postimg.cc/4Znz0VDM/prof03.jpg"
+      alt="SCANDAL early band photo">
+
+      <div class="w3-container w3-black">
+        <h3>Shoujo S</h3>
+        <p>A popular SCANDAL rock song released in 2009.</p>
+        <a href="https://www.youtube.com/results?search_query=SCANDAL+Shoujo+S"
+           target="_blank"
+           class="w3-button pink w3-margin-bottom">
+           <i class="fa fa-play"></i> LISTEN
+        </a>
+      </div>
+    </div>
+
+    <div class="w3-third w3-margin-bottom">
+      <img class="album-img"
+      src="https://www.billboard-japan.com/common/special/interview/220124_scandal/image/211226%20o1878.jpg"
+      alt="SCANDAL band photo">
+
+      <div class="w3-container w3-black">
+        <h3>Shunkan Sentimental</h3>
+        <p>An energetic song loved by many anime and J-rock fans.</p>
+        <a href="https://www.youtube.com/results?search_query=SCANDAL+Shunkan+Sentimental"
+           target="_blank"
+           class="w3-button pink w3-margin-bottom">
+           <i class="fa fa-play"></i> LISTEN
+        </a>
+      </div>
+    </div>
+
+    <div class="w3-third w3-margin-bottom">
+      <img class="album-img"
+      src="https://ogre.natalie.mu/media/pp/scandal16/scandal16_thumb.jpg?imdensity=1&imwidth=1280"
+      alt="SCANDAL band portrait">
+
+      <div class="w3-container w3-black">
+        <h3>HARUKAZE</h3>
+        <p>A memorable SCANDAL song featured in Bleach.</p>
+        <a href="https://www.youtube.com/results?search_query=SCANDAL+Harukaze"
+           target="_blank"
+           class="w3-button pink w3-margin-bottom">
+           <i class="fa fa-play"></i> LISTEN
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="w3-center">
+    <a href="https://www.youtube.com/@SCANDAL"
+       target="_blank"
+       class="w3-button w3-black w3-padding-large">
+       VISIT OFFICIAL YOUTUBE CHANNEL
+    </a>
+  </div>
+
+</div>
+
+<!-- TOUR SECTION -->
+
+<div class="w3-black" id="tour">
+
+  <div class="w3-container w3-content w3-padding-64"
+       style="max-width:850px">
+
+    <h2 class="section-title w3-center">TOUR & LIVE SHOWS</h2>
+
+    <p class="w3-opacity w3-center">
+      <i>Experience the energy of SCANDAL live!</i>
+    </p>
+
+    <br>
+
+    <div class="w3-container w3-white w3-text-black w3-padding-32">
+
+      <h3>LIVE MUSIC. UNFORGETTABLE MOMENTS.</h3>
+
+      <p>
+        SCANDAL has performed in Japan and around the world,
+        sharing their music with fans through exciting live
+        concerts and international tours.
+      </p>
+
+      <p>
+        Want to know their latest concert schedules,
+        tour announcements, and ticket information?
+      </p>
+
+      <a href="https://www.scandal-4.com/"
+         target="_blank"
+         class="w3-button pink w3-padding-large">
+         <i class="fa fa-ticket"></i> OFFICIAL TOUR INFORMATION
+      </a>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+
+<div class="w3-container w3-content w3-padding-64"
+     style="max-width:850px" id="contact">
+
+  <h2 class="section-title w3-center">CONTACT</h2>
+
+  <p class="w3-opacity w3-center">
+    <i>Are you a SCANDAL fan? Stay connected!</i>
+  </p>
+
+  <div class="w3-row w3-padding-32">
+
+    <div class="w3-col m6 w3-large w3-margin-bottom">
+
+      <p>
+        <i class="fa fa-map-marker" style="width:30px"></i>
+        Osaka, Japan
+      </p>
+
+      <p>
+        <i class="fa fa-globe" style="width:30px"></i>
+        Official Website
+      </p>
+
+      <p>
+        <a href="https://www.scandal-4.com/" target="_blank">
+          www.scandal-4.com
+        </a>
+      </p>
+
+      <p>
+        <i class="fa fa-instagram" style="width:30px"></i>
+        Instagram: @scandal_band_official
+      </p>
+
+    </div>
+
+    <div class="w3-col m6">
+
+      <form onsubmit="sendMessage(event)">
+
+        <input class="w3-input w3-border w3-margin-bottom"
+        type="text" placeholder="Your Name" required id="name">
+
+        <input class="w3-input w3-border w3-margin-bottom"
+        type="email" placeholder="Your Email" required id="email">
+
+        <textarea class="w3-input w3-border w3-margin-bottom"
+        placeholder="Your Message" required id="message"></textarea>
+
+        <button class="w3-button w3-black w3-section w3-right"
+        type="submit">
+          SEND MESSAGE
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="w3-container w3-padding-64 w3-center w3-opacity">
+
+  <h2>SCANDAL</h2>
+
+  <p>Thank you for visiting this SCANDAL fan page!</p>
+
+  <div class="social-icons">
+
+    <a href="https://www.instagram.com/scandal_band_official/"
+       target="_blank">
+       <i class="fa fa-instagram"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@SCANDAL"
+       target="_blank">
+       <i class="fa fa-youtube-play"></i>
+    </a>
+
+    <a href="https://www.facebook.com/scandal.official/"
+       target="_blank">
+       <i class="fa fa-facebook-official"></i>
+    </a>
+
+    <a href="https://x.com/scandal_band"
+       target="_blank">
+       <i class="fa fa-twitter"></i>
+    </a>
+
+  </div>
+
+  <p class="w3-medium">
+    Fan-made website for SCANDAL.
+    <br>
+    All band photos and trademarks belong to their respective owners.
+  </p>
+
+  <p class="w3-medium">
+    Powered by
+    <a href="https://www.w3schools.com/w3css/"
+       target="_blank">W3.CSS</a>
+  </p>
+
+</footer>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// AUTOMATIC SLIDESHOW
+
+var myIndex = 0;
+carousel();
+
+function carousel() {
+
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+
+  myIndex++;
+
+  if (myIndex > x.length) {
+    myIndex = 1;
+  }
+
+  x[myIndex-1].style.display = "block";
+
+  setTimeout(carousel, 4000);
+}
+
+// MOBILE NAVIGATION
+
+function myFunction() {
+
+  var x = document.getElementById("navDemo");
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else {
+    x.className = x.className.replace(" w3-show", "");
+  }
+
+}
+
+// CONTACT FORM
+
+function sendMessage(event) {
+
+  event.preventDefault();
+
+  var name = document.getElementById("name").value;
+
+  alert("Thank you, " + name +
+        "! Your message has been received in this demo.");
+
+  event.target.reset();
+
+}
+
+</script>
+
+</body>
+</html>
